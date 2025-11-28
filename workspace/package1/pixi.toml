@@ -1,0 +1,9 @@
+[package]
+name = "package1"
+version = "0.1.0"
+
+[package.build]
+backend = { name = "pixi-build-python", version = ">=0.4.2" }
+
+[package.host-dependencies]
+setuptools = ">=80.9.0,<81"

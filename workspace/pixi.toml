@@ -1,0 +1,11 @@
+[workspace]
+authors = ["Guillaume Quenneville <32133082+GuillaumeQuenneville@users.noreply.github.com>"]
+channels = ["conda-forge", "https://prefix.dev/pixi-build-backends"]
+name = "workspace"
+platforms = ["win-64", "linux-64", "osx-arm64"]
+version = "0.1.0"
+preview = ["pixi-build"]
+
+[dependencies]
+package1 = { path = "package1" }
+package2 = { path = "../package2"}
